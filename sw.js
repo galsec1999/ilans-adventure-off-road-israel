@@ -1,4 +1,4 @@
-const CACHE_NAME = 'ilans-adventure-off-road-israel-v1.5.1-pwa-1';
+const CACHE_NAME = 'ilans-adventure-off-road-israel-v1.5.2-pwa-1';
 const APP_SHELL = [
   './',
   './index.html',
