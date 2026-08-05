@@ -1,0 +1,46 @@
+{
+    "id":  "./",
+    "name":  "ספר מסלולי האדוונצ׳ר והאופרוד בישראל של אילן",
+    "short_name":  "מסלולי אילן",
+    "description":  "ספר מסלולי אדוונצ׳ר ואופרוד בישראל של אילן עם מחולל הזמנות ל־WhatsApp",
+    "lang":  "he",
+    "dir":  "rtl",
+    "start_url":  "./",
+    "scope":  "./",
+    "display":  "standalone",
+    "display_override":  [
+                             "window-controls-overlay",
+                             "standalone",
+                             "minimal-ui"
+                         ],
+    "orientation":  "any",
+    "background_color":  "#f3f6f8",
+    "theme_color":  "#102a43",
+    "categories":  [
+                       "travel",
+                       "navigation",
+                       "lifestyle"
+                   ],
+    "icons":  [
+                  {
+                      "src":  "./icons/icon-192.png",
+                      "sizes":  "192x192",
+                      "type":  "image/png",
+                      "purpose":  "any"
+                  },
+                  {
+                      "src":  "./icons/icon-512.png",
+                      "sizes":  "512x512",
+                      "type":  "image/png",
+                      "purpose":  "any"
+                  },
+                  {
+                      "src":  "./icons/maskable-512.png",
+                      "sizes":  "512x512",
+                      "type":  "image/png",
+                      "purpose":  "maskable"
+                  }
+              ],
+    "version":  "1.5",
+    "document_version":  "1.0.0"
+}

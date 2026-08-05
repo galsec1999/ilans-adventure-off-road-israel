@@ -1,0 +1,8 @@
+Ilan's Adventure Off-Road Israel — גרסת מסמך 1.0.0
+Product version: 1.5
+Built: 2026-08-05
+Source package: ספר_מסלולי_אדוונצר_ואופרוד_ישראל_v1_4_PWA
+Source index SHA-256: 8DC0E211FD0C3B216AB205615F13579C808F6AC379316DF386AEB1A479276284
+Published index SHA-256: 93EA74D8F9904185B58333240EC4B92B760E2416CB619BD8D5B0B2F1A6F780E8
+Previous version preserved: yes
+Target: GitHub Pages subpath
